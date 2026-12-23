@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <title>drift-lens</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>drift-lens</h1>
+      <p class="subtitle">Baseline vs. production PSI, KS-statistic, null-rate &amp; distribution shift inspector</p>
+    </div>
+    <div class="controls">
+      <label class="btn" for="base-input">Baseline CSV</label>
+      <input id="base-input" type="file" accept=".csv" hidden />
+      <label class="btn" for="prod-input">Production CSV</label>
+      <input id="prod-input" type="file" accept=".csv" hidden />
+      <select id="preset-select" aria-label="Select synthetic drift preset">
+        <option value="covariate">Preset: Covariate Shift</option>
+        <option value="nullspike">Preset: Null Spike</option>
+        <option value="healthy">Preset: Healthy Traffic</option>
+      </select>
+    </div>
+  </header>
+
+  <section id="scorecard" class="scorecard"></section>
+
+  <section class="grid">
+    <div class="panel">
+      <div class="panel-title">Feature Drift Summary (Click Row to Inspect)</div>
+      <div id="table-view" class="panel-body"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title" id="chart-title">Distribution Overlay</div>
+      <div id="chart-view" class="panel-body"></div>
+    </div>
+  </section>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

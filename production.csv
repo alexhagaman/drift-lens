@@ -1,0 +1,8 @@
+# production.csv
+latency_ms,token_count,plan_tier
+260,610,pro
+295,670,enterprise
+310,700,enterprise
+280,620,free
+245,590,pro
+320,,enterprise

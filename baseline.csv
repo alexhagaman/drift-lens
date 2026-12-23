@@ -1,0 +1,8 @@
+# baseline.csv
+latency_ms,token_count,plan_tier
+160,390,free
+175,410,free
+190,440,pro
+210,480,enterprise
+155,360,free
+182,425,pro
