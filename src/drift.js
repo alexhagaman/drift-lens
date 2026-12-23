@@ -30,8 +30,9 @@ function ksStatistic(a, b) {
   const sB = [...b].sort((x, y) => x - y);
   let i = 0, j = 0, maxDiff = 0;
   while (i < sA.length && j < sB.length) {
-    if (sA[i] <= sB[j]) i++;
-    else j++;
+    const v = Math.min(sA[i], sB[j]);
+    while (i < sA.length && sA[i] === v) i++;
+    while (j < sB.length && sB[j] === v) j++;
     const diff = Math.abs(i / sA.length - j / sB.length);
     if (diff > maxDiff) maxDiff = diff;
   }

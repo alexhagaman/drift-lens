@@ -19,6 +19,14 @@ body {
   background: var(--bg); color: var(--text); line-height: 1.45;
 }
 
+.back-nav {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  margin-bottom: 0.9rem; padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border); font-size: 0.8rem;
+}
+.back-nav a { color: var(--muted); text-decoration: none; transition: color 120ms ease; }
+.back-nav a:hover, .back-nav a:focus-visible { color: var(--cream); }
+
 header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
 h1 { margin: 0; font-size: 1.4rem; color: #FFFFFF; letter-spacing: -0.02em; }
 .subtitle { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.9rem; }

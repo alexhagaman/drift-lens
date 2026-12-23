@@ -1,5 +1,7 @@
 # drift-lens
 
+![drift-lens preview](./preview.png)
+
 Minimal, zero-backend baseline vs. production data drift workbench and Python CLI (PSI, KS/TVD, null-rate shifts).
 
 ## Live Demo
